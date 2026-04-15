@@ -1,0 +1,479 @@
+{
+    "Normal": {
+        "attack": {
+            "strong": [],
+            "weak": [
+                "Ground",
+                "Ghost",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Fighting"
+            ],
+            "resist": [
+                "Ghost"
+            ]
+        }
+    },
+    "Grass": {
+        "attack": {
+            "strong": [
+                "Water",
+                "Light",
+                "Ground"
+            ],
+            "weak": [
+                "Fire",
+                "Dragon",
+                "Poison",
+                "Bug",
+                "Flying",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Fire",
+                "Ice",
+                "Poison",
+                "Bug",
+                "Flying"
+            ],
+            "resist": [
+                "Water",
+                "Ground",
+                "Electric",
+                "Light"
+            ]
+        }
+    },
+    "Fire": {
+        "attack": {
+            "strong": [
+                "Grass",
+                "Ice",
+                "Bug",
+                "Mechanical"
+            ],
+            "weak": [
+                "Water",
+                "Ground",
+                "Dragon"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Water",
+                "Ground"
+            ],
+            "resist": [
+                "Grass",
+                "Ice",
+                "Bug",
+                "Cute",
+                "Mechanical"
+            ]
+        }
+    },
+    "Water": {
+        "attack": {
+            "strong": [
+                "Fire",
+                "Ground",
+                "Mechanical"
+            ],
+            "weak": [
+                "Grass",
+                "Ice",
+                "Dragon"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Grass",
+                "Electric"
+            ],
+            "resist": [
+                "Fire",
+                "Mechanical"
+            ]
+        }
+    },
+    "Light": {
+        "attack": {
+            "strong": [
+                "Ghost",
+                "Evil"
+            ],
+            "weak": [
+                "Grass",
+                "Ice"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Grass",
+                "Ghost"
+            ],
+            "resist": [
+                "Evil",
+                "Phantom"
+            ]
+        }
+    },
+    "Ground": {
+        "attack": {
+            "strong": [
+                "Fire",
+                "Ice",
+                "Electric",
+                "Poison"
+            ],
+            "weak": [
+                "Grass",
+                "Fighting"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Grass",
+                "Water",
+                "Ice",
+                "Fighting",
+                "Mechanical"
+            ],
+            "resist": [
+                "Normal",
+                "Fire",
+                "Electric",
+                "Poison",
+                "Flying"
+            ]
+        }
+    },
+    "Ice": {
+        "attack": {
+            "strong": [
+                "Grass",
+                "Ground",
+                "Dragon",
+                "Flying"
+            ],
+            "weak": [
+                "Fire",
+                "Ice",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Fire",
+                "Ground",
+                "Fighting",
+                "Mechanical"
+            ],
+            "resist": [
+                "Water",
+                "Ice",
+                "Light"
+            ]
+        }
+    },
+    "Dragon": {
+        "attack": {
+            "strong": [
+                "Dragon"
+            ],
+            "weak": [
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Ice",
+                "Dragon",
+                "Cute"
+            ],
+            "resist": [
+                "Grass",
+                "Fire",
+                "Water",
+                "Electric",
+                "Flying"
+            ]
+        }
+    },
+    "Electric": {
+        "attack": {
+            "strong": [
+                "Water",
+                "Flying"
+            ],
+            "weak": [
+                "Grass",
+                "Ground",
+                "Dragon",
+                "Electric"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Ground"
+            ],
+            "resist": [
+                "Electric",
+                "Flying",
+                "Mechanical"
+            ]
+        }
+    },
+    "Poison": {
+        "attack": {
+            "strong": [
+                "Grass",
+                "Cute"
+            ],
+            "weak": [
+                "Ground",
+                "Poison",
+                "Ghost",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Ground",
+                "Evil",
+                "Phantom"
+            ],
+            "resist": [
+                "Grass",
+                "Poison",
+                "Bug",
+                "Fighting",
+                "Cute"
+            ]
+        }
+    },
+    "Bug": {
+        "attack": {
+            "strong": [
+                "Grass",
+                "Evil",
+                "Phantom"
+            ],
+            "weak": [
+                "Fire",
+                "Poison",
+                "Fighting",
+                "Flying",
+                "Cute",
+                "Ghost",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Fire",
+                "Flying"
+            ],
+            "resist": [
+                "Grass",
+                "Fighting"
+            ]
+        }
+    },
+    "Fighting": {
+        "attack": {
+            "strong": [
+                "Normal",
+                "Ground",
+                "Ice",
+                "Evil",
+                "Mechanical"
+            ],
+            "weak": [
+                "Poison",
+                "Bug",
+                "Flying",
+                "Cute",
+                "Ghost",
+                "Phantom"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Flying",
+                "Cute",
+                "Phantom"
+            ],
+            "resist": [
+                "Ground",
+                "Bug",
+                "Evil"
+            ]
+        }
+    },
+    "Flying": {
+        "attack": {
+            "strong": [
+                "Grass",
+                "Bug",
+                "Fighting"
+            ],
+            "weak": [
+                "Ground",
+                "Dragon",
+                "Electric",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Ice",
+                "Electric"
+            ],
+            "resist": [
+                "Grass",
+                "Bug",
+                "Fighting"
+            ]
+        }
+    },
+    "Cute": {
+        "attack": {
+            "strong": [
+                "Dragon",
+                "Fighting",
+                "Evil"
+            ],
+            "weak": [
+                "Fire",
+                "Poison",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Poison",
+                "Evil",
+                "Mechanical"
+            ],
+            "resist": [
+                "Bug",
+                "Fighting"
+            ]
+        }
+    },
+    "Ghost": {
+        "attack": {
+            "strong": [
+                "Light",
+                "Ghost",
+                "Phantom"
+            ],
+            "weak": [
+                "Normal",
+                "Evil"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Light",
+                "Ghost",
+                "Evil"
+            ],
+            "resist": [
+                "Normal",
+                "Poison",
+                "Bug",
+                "Fighting"
+            ]
+        }
+    },
+    "Evil": {
+        "attack": {
+            "strong": [
+                "Poison",
+                "Cute",
+                "Ghost"
+            ],
+            "weak": [
+                "Light",
+                "Fighting",
+                "Evil"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Light",
+                "Bug",
+                "Fighting",
+                "Cute"
+            ],
+            "resist": [
+                "Ghost",
+                "Evil"
+            ]
+        }
+    },
+    "Mechanical": {
+        "attack": {
+            "strong": [
+                "Ground",
+                "Ice",
+                "Cute"
+            ],
+            "weak": [
+                "Fire",
+                "Water",
+                "Electric",
+                "Mechanical"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Fire",
+                "Water",
+                "Fighting"
+            ],
+            "resist": [
+                "Normal",
+                "Grass",
+                "Ice",
+                "Dragon",
+                "Poison",
+                "Bug",
+                "Flying",
+                "Cute",
+                "Mechanical",
+                "Phantom"
+            ]
+        }
+    },
+    "Phantom": {
+        "attack": {
+            "strong": [
+                "Poison",
+                "Fighting"
+            ],
+            "weak": [
+                "Light",
+                "Mechanical",
+                "Phantom"
+            ]
+        },
+        "defense": {
+            "weak": [
+                "Bug",
+                "Ghost"
+            ],
+            "resist": [
+                "Fighting",
+                "Phantom"
+            ]
+        }
+    }
+}
