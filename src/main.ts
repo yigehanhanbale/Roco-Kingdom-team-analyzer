@@ -245,12 +245,12 @@ function fillDemoTeam(): void {
     return;
   }
   const demo: Array<{ name: string; types: [string] | [string, string] }> = [
-    { name: "示例火飞", types: ["Fire", "Flying"] },
-    { name: "草毒", types: ["Grass", "Poison"] },
-    { name: "水", types: ["Water"] },
-    { name: "电", types: ["Electric"] },
-    { name: "冰", types: ["Ice"] },
-    { name: "龙", types: ["Dragon"] },
+    { name: "示例火飞", types: ["火", "翼"] },
+    { name: "草毒", types: ["草", "毒"] },
+    { name: "水", types: ["水"] },
+    { name: "电", types: ["电"] },
+    { name: "冰", types: ["冰"] },
+    { name: "龙", types: ["龙"] },
   ];
   const rows = teamGrid.querySelectorAll<HTMLDivElement>(".team-row");
   rows.forEach((row, index) => {

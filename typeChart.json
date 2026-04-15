@@ -1,478 +1,478 @@
 {
-    "Normal": {
+    "普通": {
         "attack": {
             "strong": [],
             "weak": [
-                "Ground",
-                "Ghost",
-                "Mechanical"
+                "土",
+                "幽",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Fighting"
+                "武"
             ],
             "resist": [
-                "Ghost"
+                "幽"
             ]
         }
     },
-    "Grass": {
+    "草": {
         "attack": {
             "strong": [
-                "Water",
-                "Light",
-                "Ground"
+                "水",
+                "光",
+                "土"
             ],
             "weak": [
-                "Fire",
-                "Dragon",
-                "Poison",
-                "Bug",
-                "Flying",
-                "Mechanical"
+                "火",
+                "龙",
+                "毒",
+                "虫",
+                "翼",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Fire",
-                "Ice",
-                "Poison",
-                "Bug",
-                "Flying"
+                "火",
+                "冰",
+                "毒",
+                "虫",
+                "翼"
             ],
             "resist": [
-                "Water",
-                "Ground",
-                "Electric",
-                "Light"
+                "水",
+                "土",
+                "电",
+                "光"
             ]
         }
     },
-    "Fire": {
+    "火": {
         "attack": {
             "strong": [
-                "Grass",
-                "Ice",
-                "Bug",
-                "Mechanical"
+                "草",
+                "冰",
+                "虫",
+                "机械"
             ],
             "weak": [
-                "Water",
-                "Ground",
-                "Dragon"
+                "水",
+                "土",
+                "龙"
             ]
         },
         "defense": {
             "weak": [
-                "Water",
-                "Ground"
+                "水",
+                "土"
             ],
             "resist": [
-                "Grass",
-                "Ice",
-                "Bug",
-                "Cute",
-                "Mechanical"
+                "草",
+                "冰",
+                "虫",
+                "萌",
+                "机械"
             ]
         }
     },
-    "Water": {
+    "水": {
         "attack": {
             "strong": [
-                "Fire",
-                "Ground",
-                "Mechanical"
+                "火",
+                "土",
+                "机械"
             ],
             "weak": [
-                "Grass",
-                "Ice",
-                "Dragon"
+                "草",
+                "冰",
+                "龙"
             ]
         },
         "defense": {
             "weak": [
-                "Grass",
-                "Electric"
+                "草",
+                "电"
             ],
             "resist": [
-                "Fire",
-                "Mechanical"
+                "火",
+                "机械"
             ]
         }
     },
-    "Light": {
+    "光": {
         "attack": {
             "strong": [
-                "Ghost",
-                "Evil"
+                "幽",
+                "恶魔"
             ],
             "weak": [
-                "Grass",
-                "Ice"
+                "草",
+                "冰"
             ]
         },
         "defense": {
             "weak": [
-                "Grass",
-                "Ghost"
+                "草",
+                "幽"
             ],
             "resist": [
-                "Evil",
-                "Phantom"
+                "恶魔",
+                "冥"
             ]
         }
     },
-    "Ground": {
+    "土": {
         "attack": {
             "strong": [
-                "Fire",
-                "Ice",
-                "Electric",
-                "Poison"
+                "火",
+                "冰",
+                "电",
+                "毒"
             ],
             "weak": [
-                "Grass",
-                "Fighting"
+                "草",
+                "武"
             ]
         },
         "defense": {
             "weak": [
-                "Grass",
-                "Water",
-                "Ice",
-                "Fighting",
-                "Mechanical"
+                "草",
+                "水",
+                "冰",
+                "武",
+                "机械"
             ],
             "resist": [
-                "Normal",
-                "Fire",
-                "Electric",
-                "Poison",
-                "Flying"
+                "普通",
+                "火",
+                "电",
+                "毒",
+                "翼"
             ]
         }
     },
-    "Ice": {
+    "冰": {
         "attack": {
             "strong": [
-                "Grass",
-                "Ground",
-                "Dragon",
-                "Flying"
+                "草",
+                "土",
+                "龙",
+                "翼"
             ],
             "weak": [
-                "Fire",
-                "Ice",
-                "Mechanical"
+                "火",
+                "冰",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Fire",
-                "Ground",
-                "Fighting",
-                "Mechanical"
+                "火",
+                "土",
+                "武",
+                "机械"
             ],
             "resist": [
-                "Water",
-                "Ice",
-                "Light"
+                "水",
+                "冰",
+                "光"
             ]
         }
     },
-    "Dragon": {
+    "龙": {
         "attack": {
             "strong": [
-                "Dragon"
+                "龙"
             ],
             "weak": [
-                "Mechanical"
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Ice",
-                "Dragon",
-                "Cute"
+                "冰",
+                "龙",
+                "萌"
             ],
             "resist": [
-                "Grass",
-                "Fire",
-                "Water",
-                "Electric",
-                "Flying"
+                "草",
+                "火",
+                "水",
+                "电",
+                "翼"
             ]
         }
     },
-    "Electric": {
+    "电": {
         "attack": {
             "strong": [
-                "Water",
-                "Flying"
+                "水",
+                "翼"
             ],
             "weak": [
-                "Grass",
-                "Ground",
-                "Dragon",
-                "Electric"
+                "草",
+                "土",
+                "龙",
+                "电"
             ]
         },
         "defense": {
             "weak": [
-                "Ground"
+                "土"
             ],
             "resist": [
-                "Electric",
-                "Flying",
-                "Mechanical"
+                "电",
+                "翼",
+                "机械"
             ]
         }
     },
-    "Poison": {
+    "毒": {
         "attack": {
             "strong": [
-                "Grass",
-                "Cute"
+                "草",
+                "萌"
             ],
             "weak": [
-                "Ground",
-                "Poison",
-                "Ghost",
-                "Mechanical"
+                "土",
+                "毒",
+                "幽",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Ground",
-                "Evil",
-                "Phantom"
+                "土",
+                "恶魔",
+                "冥"
             ],
             "resist": [
-                "Grass",
-                "Poison",
-                "Bug",
-                "Fighting",
-                "Cute"
+                "草",
+                "毒",
+                "虫",
+                "武",
+                "萌"
             ]
         }
     },
-    "Bug": {
+    "虫": {
         "attack": {
             "strong": [
-                "Grass",
-                "Evil",
-                "Phantom"
+                "草",
+                "恶魔",
+                "冥"
             ],
             "weak": [
-                "Fire",
-                "Poison",
-                "Fighting",
-                "Flying",
-                "Cute",
-                "Ghost",
-                "Mechanical"
+                "火",
+                "毒",
+                "武",
+                "翼",
+                "萌",
+                "幽",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Fire",
-                "Flying"
+                "火",
+                "翼"
             ],
             "resist": [
-                "Grass",
-                "Fighting"
+                "草",
+                "武"
             ]
         }
     },
-    "Fighting": {
+    "武": {
         "attack": {
             "strong": [
-                "Normal",
-                "Ground",
-                "Ice",
-                "Evil",
-                "Mechanical"
+                "普通",
+                "土",
+                "冰",
+                "恶魔",
+                "机械"
             ],
             "weak": [
-                "Poison",
-                "Bug",
-                "Flying",
-                "Cute",
-                "Ghost",
-                "Phantom"
+                "毒",
+                "虫",
+                "翼",
+                "萌",
+                "幽",
+                "冥"
             ]
         },
         "defense": {
             "weak": [
-                "Flying",
-                "Cute",
-                "Phantom"
+                "翼",
+                "萌",
+                "冥"
             ],
             "resist": [
-                "Ground",
-                "Bug",
-                "Evil"
+                "土",
+                "虫",
+                "恶魔"
             ]
         }
     },
-    "Flying": {
+    "翼": {
         "attack": {
             "strong": [
-                "Grass",
-                "Bug",
-                "Fighting"
+                "草",
+                "虫",
+                "武"
             ],
             "weak": [
-                "Ground",
-                "Dragon",
-                "Electric",
-                "Mechanical"
+                "土",
+                "龙",
+                "电",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Ice",
-                "Electric"
+                "冰",
+                "电"
             ],
             "resist": [
-                "Grass",
-                "Bug",
-                "Fighting"
+                "草",
+                "虫",
+                "武"
             ]
         }
     },
-    "Cute": {
+    "萌": {
         "attack": {
             "strong": [
-                "Dragon",
-                "Fighting",
-                "Evil"
+                "龙",
+                "武",
+                "恶魔"
             ],
             "weak": [
-                "Fire",
-                "Poison",
-                "Mechanical"
+                "火",
+                "毒",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Poison",
-                "Evil",
-                "Mechanical"
+                "毒",
+                "恶魔",
+                "机械"
             ],
             "resist": [
-                "Bug",
-                "Fighting"
+                "虫",
+                "武"
             ]
         }
     },
-    "Ghost": {
+    "幽": {
         "attack": {
             "strong": [
-                "Light",
-                "Ghost",
-                "Phantom"
+                "光",
+                "幽",
+                "冥"
             ],
             "weak": [
-                "Normal",
-                "Evil"
+                "普通",
+                "恶魔"
             ]
         },
         "defense": {
             "weak": [
-                "Light",
-                "Ghost",
-                "Evil"
+                "光",
+                "幽",
+                "恶魔"
             ],
             "resist": [
-                "Normal",
-                "Poison",
-                "Bug",
-                "Fighting"
+                "普通",
+                "毒",
+                "虫",
+                "武"
             ]
         }
     },
-    "Evil": {
+    "恶魔": {
         "attack": {
             "strong": [
-                "Poison",
-                "Cute",
-                "Ghost"
+                "毒",
+                "萌",
+                "幽"
             ],
             "weak": [
-                "Light",
-                "Fighting",
-                "Evil"
+                "光",
+                "武",
+                "恶魔"
             ]
         },
         "defense": {
             "weak": [
-                "Light",
-                "Bug",
-                "Fighting",
-                "Cute"
+                "光",
+                "虫",
+                "武",
+                "萌"
             ],
             "resist": [
-                "Ghost",
-                "Evil"
+                "幽",
+                "恶魔"
             ]
         }
     },
-    "Mechanical": {
+    "机械": {
         "attack": {
             "strong": [
-                "Ground",
-                "Ice",
-                "Cute"
+                "土",
+                "冰",
+                "萌"
             ],
             "weak": [
-                "Fire",
-                "Water",
-                "Electric",
-                "Mechanical"
+                "火",
+                "水",
+                "电",
+                "机械"
             ]
         },
         "defense": {
             "weak": [
-                "Fire",
-                "Water",
-                "Fighting"
+                "火",
+                "水",
+                "武"
             ],
             "resist": [
-                "Normal",
-                "Grass",
-                "Ice",
-                "Dragon",
-                "Poison",
-                "Bug",
-                "Flying",
-                "Cute",
-                "Mechanical",
-                "Phantom"
+                "普通",
+                "草",
+                "冰",
+                "龙",
+                "毒",
+                "虫",
+                "翼",
+                "萌",
+                "机械",
+                "冥"
             ]
         }
     },
-    "Phantom": {
+    "冥": {
         "attack": {
             "strong": [
-                "Poison",
-                "Fighting"
+                "毒",
+                "武"
             ],
             "weak": [
-                "Light",
-                "Mechanical",
-                "Phantom"
+                "光",
+                "机械",
+                "冥"
             ]
         },
         "defense": {
             "weak": [
-                "Bug",
-                "Ghost"
+                "虫",
+                "幽"
             ],
             "resist": [
-                "Fighting",
-                "Phantom"
+                "武",
+                "冥"
             ]
         }
     }
